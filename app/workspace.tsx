@@ -227,6 +227,7 @@ export function Workspace() {
                     selectedNotebookId={selectedNotebookId}
                     setSelectedNoteId={setSelectedNoteId}
                     selectedNoteId={selectedNoteId}
+                    deletedNotesSelected={deletedNotesSelected}
                     openStackId={openStackId}
                     recordVisit={recordVisit}
                     notebooks={notebooks}

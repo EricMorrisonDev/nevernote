@@ -19,8 +19,6 @@ interface NotebooksPanelProps {
     selectedNotebookId: string | null,
     setSelectedNotebookId: Dispatch<SetStateAction<string | null>>
     setSelectedNoteId: Dispatch<SetStateAction<string | null>>
-    deletedNotesSelected: boolean
-    setDeletedNotesSelected: Dispatch<SetStateAction<boolean>>
     openStackId: string
     setOpenStackId: Dispatch<SetStateAction<string>>
     notebooks: Notebook[] | null
@@ -618,12 +616,11 @@ export function NotebooksPanel({
                         ))
                     )}
                 </ul>
-                <div className={deletedNotesSelected ? "flex mt-3 ml-4 rounded-xl border border-accent/50 bg-surface p-2" : "flex group ml-6 mt-6"}>
+                <div className={"flex mt-3 ml-4 rounded-xl border border-accent/50 bg-surface p-2"}>
                     <button 
                      className="flex w-full items-center gap-2 text-left rounded-md  text-foreground hover:text-control-hover"
                      onClick={ () => {
                          setSelectedNotebookId(null)
-                         setDeletedNotesSelected( prev => !prev)
                          setSelectedNoteId(null)
                         }}
                     >
